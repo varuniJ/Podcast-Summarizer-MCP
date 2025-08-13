@@ -17,12 +17,7 @@ echo "GROQ_API_KEY=your_groq_api_key_here" > .env
 
 ## Usage
 
-### Option 1: Run Everything Together
-```bash
-python run_podcast_summarizer.py
-```
-
-### Option 2: Run Server and Client Separately
+### Option 1: Run Server and Client Separately
 
 1. Start the MCP server:
 ```bash
@@ -34,7 +29,7 @@ python podcast_mcp_server.py
 python mcp_client.py
 ```
 
-### Option 3: Use with Claude Desktop
+### Option 2: Use with Claude Desktop
 
 1. Start the MCP server:
 ```bash
