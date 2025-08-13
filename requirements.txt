@@ -1,0 +1,6 @@
+faster-whisper
+yt-dlp
+groq
+mcp[cli]
+requests
+python-dotenv
